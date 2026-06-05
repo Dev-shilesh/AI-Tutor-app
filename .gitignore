@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+*.pyd
+*.dll
+*.lib
+*.pdf
+uploads/
+Backend/uploads/
+.env
+venv/
+node_modules/
+dist/
+build/
